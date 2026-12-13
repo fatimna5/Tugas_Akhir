@@ -11,6 +11,6 @@ Warna
 
 Halaman Aplikasi
 
-1. Dashboard: Menampilkan total pemasukan, pengeluaran, dan sisa saldo.
+1. Dashboard: Menampilkan total pemasukan, pengeluaran, dan saldo.
 2. Transactions: Menampilkan dan mencatat transaksi pemasukan maupun pengeluaran.
 3. Reports: Menampilkan riwayat transaksi yang telah dicatat.
