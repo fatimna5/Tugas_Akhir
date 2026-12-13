@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7f5;
+  color: #212121;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #ffffff;
+  padding: 25px 15px;
+  border-right: 1px solid #eeeeee;
+}
+
+.sidebar h2 {
+  color: #2e7d32;
+  margin-bottom: 30px;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+nav button {
+  padding: 12px;
+  border: none;
+  background: white;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+nav button:hover,
+nav button.aktif {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.content {
+  flex: 1;
+  padding: 35px;
+}
+
+.content h1 {
+  margin-bottom: 8px;
+}
+
+.content > p {
+  color: #757575;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eeeeee;
+}
+
+.card p {
+  color: #757575;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  color: #2e7d32;
+}
+
+@media (max-width: 600px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .content {
+    padding: 20px;
+  }
+}
+/* Form Transaksi */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 450px;
+  margin: 20px 0;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.simpan {
+  padding: 12px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.simpan:hover {
+  background: #256628;
+}
+
+.item-transaksi {
+  padding: 12px;
+  margin-top: 10px;
+  background: #f1f8f1;
+  border-radius: 6px;
+}
