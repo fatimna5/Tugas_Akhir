@@ -4,7 +4,7 @@ const app = new Hono()
 
 app.get('/', (c) => {
   return c.json({
-    pesan: 'Backend MyFinance berhasil berjalan!',
+    pesan: 'MyFinance berhasil berjalan!',
   })
 })
 
